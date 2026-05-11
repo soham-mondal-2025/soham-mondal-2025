@@ -12,9 +12,6 @@ FULL STACK DEVELOPER | REACT USER |  STUDENT <br>CURRENTLY LEARNING<br>SCHOOLING
 ![](https://streak-stats.demolab.com/?user=soham-mondal-2025&theme=aura&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=soham-mondal-2025&theme=aura&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=soham-mondal-2025&theme=nord&no-frame=true&no-bg=true&margin-w=4)
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 

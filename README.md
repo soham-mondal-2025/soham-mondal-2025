@@ -25,7 +25,7 @@ FULL STACK DEVELOPER | REACT USER |  STUDENT <br>CURRENTLY LEARNING<br>SCHOOLING
 [![](https://komarev.com/ghpvc/?username=soham-mondal-2025&icon=0&color=7)](https://visitcount.itsvg.in)
 
   ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/LETS GRAB A SNACK) 
+  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/LETS-GRAB-A-SNACK) 
 
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
